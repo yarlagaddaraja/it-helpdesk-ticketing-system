@@ -1,0 +1,54 @@
+.register-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+       background-color: white;
+    width: 600px;
+    max-width: 90%;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+.register-page form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 45%;
+}
+.form-group input {
+    background-color: rgb(242, 243, 243);
+    border: 1px solid rgb(242, 243, 243);
+    border-radius: 4px;
+    height: 40px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.Register{
+    border-radius: 12px;
+    padding:13px;
+}
+.register-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100% ;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.close-btn {
+    align-self: flex-end;
+    color: #222;
+    background: transparent;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
