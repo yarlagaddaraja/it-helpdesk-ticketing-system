@@ -55,8 +55,8 @@ export default function Login() {
       </section>
        {/* Register popup condition */}
             {showRegister && <Register onClose={()=>setShowRegister(false)} />}
-              {/*forgot password popup condition*/}
-              {resetPassw0rd &&<ForgotPassword/>}
+       {/*forgot password popup condition*/}
+       {resetPassw0rd &&<ForgotPassword onClose={()=>setresetPassword(false)}/>}
      </main>
     </div>
   );

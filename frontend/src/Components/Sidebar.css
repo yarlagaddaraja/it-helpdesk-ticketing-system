@@ -1,0 +1,94 @@
+.side-bar{
+    display: flex;
+    flex-direction: column;
+    width: 260px;
+    min-height: 100vh;
+    background-color: white;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 1px solid lightgray;
+}
+.nav-bar a.active {
+    background-color: #17345B;
+    color: white;
+    border-radius: 8px;
+}
+.h-1{
+    font-size: 20px;
+    position: relative;
+    bottom:50px;
+    left:50px;
+}
+.nav-bar{
+    gap: 20px;
+}
+.nav-bar a{
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    border: 1px solid lightgrey;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 20px;
+    gap: 10px;
+    border-radius: 8px;
+     color: #536174;
+}
+.nav-bar a:hover{
+    transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+.footer-section{
+    margin-top: auto;
+    left: 40px;
+    position: relative;
+    bottom:40px;
+}
+.log{
+    display: flex;
+    text-decoration: none;
+    gap: 10px;
+}
+.sidebar {
+    width: 260px;
+    flex-shrink: 0;
+}
+.side-bar p{
+    font-size: 11px;
+    color:#536174;
+    font-weight: 550;
+    position: relative;
+    left:20px;
+}
+.fa-headset{
+    width: 45px;
+    height: 45px;
+    color:white;
+    border: 1px solid rgb(3, 186, 247);
+    background-color:rgb(23, 143, 241) ;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+.footer-section h5{
+    display: flex;
+    position: relative;
+    top:30px;
+    left:20px;
+}
+.footer-section p{
+    display: flex;
+    position: relative;
+    top:15px;
+    left:20px;
+    font-size: 10px;
+}
+.footer-section .ic{
+    display: flex;
+    position: relative;
+    top:75px;
+    left:-10px;
+    font-size: 15px;
+    color:#536174;
+}

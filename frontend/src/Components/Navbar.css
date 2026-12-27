@@ -1,0 +1,40 @@
+.navbar{
+    display: flex;
+    border:1px solid light gray;
+    justify-content: space-between;
+    border-top: 20px;
+}
+.user-icon{
+    display:flex;
+    font-size: 27px;
+    position: relative;
+    top:30px;
+    right:90px;
+}
+.nav-right p{
+    position: relative;
+    right:50px;
+    top:9px;
+    font-size: 11px;
+    color:  #526174;
+    font-weight: 550;
+}
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 16px;
+}
+
+.breadcrumb span {
+    color: #64748b;
+}
+
+.breadcrumb i {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.breadcrumb strong {
+    color: #172033;
+}
