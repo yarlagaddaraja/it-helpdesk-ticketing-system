@@ -1,0 +1,208 @@
+.tk{
+    display:flex;
+    flex-direction: column;
+    position: relative;
+    left:50px;
+    bottom:15px;
+}
+.tk p{
+    font-size: 11px;
+    color:#0b57c3;
+    font-weight: 550;
+}
+.tk h6{
+    font-size: 13px;
+    color:#536174;
+    font-weight: 550;
+    position: relative;
+    bottom:45px;
+}
+.create-ticket-content{
+    display: flex;
+    flex-direction: column;
+}
+.fo-inst-content{
+    display: flex;
+    position: relative;
+    left:40px;
+    bottom: 30px;
+}
+.form-divider {
+    border: none;
+    border-top: 2px solid #e5e7eb;
+    margin: 20px 0;
+    position: relative;
+    bottom:30px;
+}
+
+/* form properties */
+
+.form-info{
+    border: 1px solid lightgray;
+    width:65%;
+    border-radius: 14px;
+    padding:15px 15px 14px 15px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    bottom: 40px;
+}
+.form-info h2{
+    position: relative;
+    bottom:14px;
+}
+.form-info p{
+    position:relative;
+    bottom: 30px;
+    left:7px;
+    font-size: 13px;
+    color: #536174;
+}
+.tc{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left:10px;
+    bottom:35px;
+}
+.tc input{
+    width:97%;
+    height: 42px;
+    border: 1px solid lightgray;
+    border-radius: 11px;
+    background-color: #fcfdff;
+    padding-left: 20px;
+}
+.tc-description textarea{
+    width:97%;
+    height: 90px;
+    border: 1px solid lightgray;
+    border-radius: 11px;
+    background-color: #fcfdff;
+    padding-left: 20px;
+}
+.tc-description{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left:10px;
+    bottom:25px;
+}
+.tc-description textarea {
+    width: 100%;
+    height: 120px;
+    padding: 12px 15px;
+    box-sizing: border-box;
+}
+.cat{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left:10px;
+    bottom:20px;
+}
+.cat p{
+    position: relative;
+    bottom:5px;
+}
+.cat select{
+    width:45%;
+    height: 40px;
+    border: 1px solid lightgray;
+    border-radius: 11px;
+    background-color: #fcfdff;
+    padding-left: 20px;
+}
+.prio {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left:410px;
+    bottom:130px;
+    margin-bottom: -110px;
+}
+.prio select{
+    width:45%;
+    height: 40px;
+    border: 1px solid lightgray;
+    border-radius: 11px;
+    background-color: #fcfdff;
+    padding-left: 20px;
+}
+.prio p{
+    position: relative;
+    bottom:5px;
+}
+
+.file-upload{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left:20px;
+    margin-top: 12px;
+}
+.form-divider1{
+    border: none;
+    border-top: 2px solid #e5e7eb;
+    width: 100%;
+    margin: 16px 0 12px 0;
+}
+.form-actions{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+}
+.cancel-btn{
+    width:11%;
+    color:black;
+    background-color: white;
+}
+.submit{
+    width: 20%;
+    gap:20px;
+}
+
+/* the instruction properties */
+
+.instructions{
+    position: relative;
+    left: 20px;
+    border: 1px solid lightgray;
+    border-radius: 12px;
+    padding: 10px;
+    height: 30%;
+    position: relative;
+    bottom:40px;
+}
+
+.instructions p{
+    max-width: 300px;
+    font-size: 14px;
+    color:#536174;
+    font-weight: 500;
+    position:relative;
+    bottom:15px;
+    left:10px;
+}
+.instructions h5 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    position: relative;
+    left:10px;
+}
+.instructions h3{
+    position: relative;
+    left:33px;
+    bottom:20px;
+    margin-bottom: -15px;
+}
+.fa-circle-info{
+    position: relative;
+    top:19px;
+    left:10px;
+    font-size: 18px;
+    color: rgb(50, 164, 202);
+    background-color: white;
+}

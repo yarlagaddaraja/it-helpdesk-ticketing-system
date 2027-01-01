@@ -47,10 +47,24 @@
     display: flex;
     text-decoration: none;
     gap: 10px;
+    position: relative;
+    bottom:170px;
 }
 .sidebar {
     width: 260px;
+    min-height: 110vh;
     flex-shrink: 0;
+}
+
+.side-bar {
+    display: flex;
+    flex-direction: column;
+    width: 260px;
+    min-height: 120vh;
+    background-color: white;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 1px solid lightgray;
 }
 .side-bar p{
     font-size: 11px;
@@ -74,20 +88,20 @@
 .footer-section h5{
     display: flex;
     position: relative;
-    top:30px;
+    bottom:110px;
     left:20px;
 }
 .footer-section p{
     display: flex;
     position: relative;
-    top:15px;
+    bottom:130px;
     left:20px;
     font-size: 10px;
 }
 .footer-section .ic{
     display: flex;
     position: relative;
-    top:75px;
+    bottom:65px;
     left:-10px;
     font-size: 15px;
     color:#536174;

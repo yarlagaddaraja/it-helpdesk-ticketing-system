@@ -1,6 +1,6 @@
 
 .recent-ticket {
-    width: 93%;
+    width: 95%;
     margin: 20px auto;
     background-color: white;
     border: 1px solid #e0e0e0;
@@ -10,7 +10,7 @@
 .recent-ticket{
     position: relative;
     bottom:88px;
-    left:10px;
+    right:px;
 }
 .ticket-table {
     width: 100%;

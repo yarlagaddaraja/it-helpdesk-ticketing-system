@@ -28,6 +28,10 @@ main{
     align-items: center;
     font-size: 25px;
 }
+#icon{
+    position: relative;
+    font-size: 5px;
+}
 .help{
      font-size: 24px;
   font-weight: 500px;
@@ -57,12 +61,13 @@ main{
   font-size: 15px;
   position: relative;
   left:75px;
-  bottom:65px;
+  bottom:20px;
 }
-.tc{
-  position: relative;
-  bottom: 60px;
-  left:75px;
+.ticket-card .tc {
+    position: absolute !important;
+    left: 90px !important;
+    bottom:  50px !important;
+    margin: 0 !important;
 }
 .con{
   position: relative;
@@ -97,9 +102,9 @@ main{
 }
 #cs{
     position: relative;
-    left:5px;
-    top:1px;
-    font-size: 50px;
+    left:25px;
+    top:17px;
+    font-size: 27px;
 }
 .ticket-card{
     background-color: #17345B;

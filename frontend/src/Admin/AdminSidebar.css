@@ -1,0 +1,125 @@
+
+/* Admin Sidebar */
+.Admin-sidebar {
+    display: flex;
+    flex-direction: column;
+    width: 260px;
+    height: 100vh;
+    flex-shrink: 0;
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    box-sizing: border-box;
+    border: 1px solid lightgray;
+
+}
+
+/* Headset Icon */
+.Admin-sidebar > .fa-headset {
+    width: 45px;
+    height: 45px;
+    color: white;
+    background-color: rgb(23, 143, 241);
+    border: 1px solid rgb(3, 186, 247);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+/* Heading */
+.Admin-sidebar .h-1 {
+    font-size: 20px;
+    position: relative;
+    bottom: 50px;
+    left: 50px;
+}
+
+/* Workspace */
+.Admin-workspace {
+    font-size: 11px;
+    color: #536174;
+    font-weight: 550;
+    position: relative;
+    left: 20px;
+    bottom: 50px;
+}
+
+/* Navigation */
+.Admin-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+    bottom: 40px;
+}
+
+.Admin-nav a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    padding: 12px;
+    gap: 10px;
+    border-radius: 8px;
+    color: #536174;
+    margin-bottom: 8px;
+}
+
+.Admin-nav a.active {
+    background-color: #17345B;
+    color: white;
+}
+
+.Admin-nav a:hover:not(.active) {
+    background-color: #f0f3f7;
+}
+
+/* Footer */
+.Admin-footer {
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+/* Logout */
+.log {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 10px;
+    color: #536174;
+    margin-bottom: 35px;
+    padding-left: 20px;
+    position: relative;
+    bottom: 60px;
+}
+
+/* Northstar Branding */
+.Admin-brand {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding-left: 12px;
+}
+
+.Admin-brand h5 {
+    margin: 0 0 5px;
+    color: #17345B;
+}
+
+.Admin-brand p {
+    margin: 0;
+    font-size: 11px;
+    color: #536174;
+}
+
+.ic {
+    font-size: 15px;
+    color: #536174;
+    margin-top: 2px;
+}
+
+/* Global page sizing */
+html, body, #root {
+    margin: 0;
+    min-height: 100%;
+}

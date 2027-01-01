@@ -4,6 +4,7 @@ import Sidebar from '../Components/Sidebar'
 import './EmployeeDashboard.css'
 import Navbar from '../Components/Navbar'
 import RecentTicket from '../Components/RecentTicket'
+import MyTickets from './MyTickets'
 export default function EmployeeDashboard() {
    const navigate=useNavigate();
   return (
@@ -48,7 +49,7 @@ export default function EmployeeDashboard() {
         <h3>Recent tickets</h3>
         <p>The latest update on your tickets</p>
         </div>
-        <button className='t-btn'>view all tickets <i class="fa-solid fa-arrow-right-long"></i></button>
+        <button onClick={()=> navigate('/MyTickets')} className='t-btn'>view all tickets <i class="fa-solid fa-arrow-right-long"></i></button>
         <RecentTicket/>
       </div>
     </div>

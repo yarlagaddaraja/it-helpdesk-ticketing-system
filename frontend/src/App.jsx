@@ -8,6 +8,7 @@ import Sidebar from './Components/Sidebar'
 import Navbar from './Components/Navbar'
 import CreateTicket from './pages/CreateTicket'
 import MyTickets from './pages/MyTickets'
+import AdminDashboard from '../src/Admin/AdminDashboard'
 const App = () => {
   return (
     <BrowserRouter>
@@ -19,7 +20,8 @@ const App = () => {
         <Route path="/Sidebar" element={<Sidebar/>}></Route>
         <Route path="/EmployeeDashboard" element={<EmployeeDashboard/>}></Route>
         <Route path="/CreateTicket" element={<CreateTicket/>}></Route>
-        <Route path="/MyTickets" element={<MyTickets/>}></Route>
+        <Route path="MyTickets/" element={<MyTickets/>}></Route>
+        <Route path="/admindashboard" element={<AdminDashboard/>}></Route>
       </Routes>
     </BrowserRouter>
   )
