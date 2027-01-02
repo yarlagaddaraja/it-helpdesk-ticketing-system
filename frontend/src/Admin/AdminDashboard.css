@@ -15,11 +15,29 @@
 .dashboard-data{
     display: flex;
     position: relative;
-    left:90px;
-    gap:100px;
+    left:60px;
+    gap:40px;
     bottom:20px;
+}
+.dashboard-data h4{
+    position: relative;
+    display: flex;
+    left:40px;
+    gap:60px;
+}
+.dashboard-data p{
+    position: relative;
+    left:135px;
+    font-size: 13px;
+    bottom: 15px;
+    color: rgb(128, 125, 125);
+}
+.admin-open h4{
+    position: relative;
+    left:45px;
 }
 .admin-open,.admin-resolved,.admin-sla,.admin-progress{
   border:1px solid lightgray;
   width: 20%;
+  border-radius: 12px;
 }

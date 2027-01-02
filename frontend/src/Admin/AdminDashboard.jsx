@@ -14,11 +14,11 @@ export default function AdminDashboard() {
      <p>Overview of your IT helpdesk performance and tickets</p>
      <div className='dashboard-data'>
       <div className='admin-open'>
-        <h4><i class="fa-regular fa-file"></i>Open</h4>
+        <h4><i class="fa-solid fa-file-lines"></i>Open</h4>
         <p>from last week</p>
       </div>
       <div className='admin-progress'>
-        <h4><i class="fa-regular fa-file"></i>/In Progress</h4>
+        <h4><i class="fa-solid fa-hourglass-half"></i>In Progress</h4>
          <p>from last week</p>
       </div>
       <div className='admin-resolved'>
